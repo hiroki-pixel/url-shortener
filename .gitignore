@@ -5,3 +5,5 @@
 # Lambda build artifacts
 /lambda.zip
 /server
+/build/
+/lambda-migrate.zip
