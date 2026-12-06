@@ -7,3 +7,6 @@
 /server
 /build/
 /lambda-migrate.zip
+
+# Session cookies
+cookies.txt
